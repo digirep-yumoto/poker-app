@@ -1,0 +1,31 @@
+# 依存パッケージ
+node_modules/
+.pnp
+.pnp.js
+
+# ビルド成果物
+dist/
+build/
+out/
+.next/
+
+# 環境変数・秘密情報
+.env
+.env.*
+!.env.example
+*.key
+credentials*.json
+
+# ログ・キャッシュ
+*.log
+npm-debug.log*
+.cache/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディタ
+.vscode/
+.idea/
